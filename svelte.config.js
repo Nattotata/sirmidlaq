@@ -1,13 +1,13 @@
 import adapter from '@sveltejs/adapter-vercel';
 import { vitePreprocess } from '@sveltejs/kit/vite';
 import { mdsvex } from 'mdsvex';
-import chordPlugin from './src/plugins/chord-plugin.js';
+import remarkArbitraryDelimiter from 'remark-arbitrary-delimiter';
 
 /** @type {import('mdsvex').MdsvexOptions} */
 
 const MdsvexOptions = {
 	extensions: ['.md', '.mdx'],
-	remarkPlugins: [chordPlugin]
+	remarkPlugins: [[remarkArbitraryDelimiter, { delimiter: '::', className: 'chord' }]]
 };
 
 /** @type {import('@sveltejs/kit').Config} */

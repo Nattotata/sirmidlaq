@@ -46,7 +46,6 @@ On a ::D#::beach and it's ::D::drown
 
 ::G::Trauma tone ::D#::pushing through its ::D::horn  
 
-  
 ::D#::Treated with ::A#::leftover liquid  
 
 ::F::Trainin' the ::C::sun to fall down  
