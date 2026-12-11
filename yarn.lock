@@ -1726,10 +1726,10 @@ readdirp@~3.6.0:
   dependencies:
     picomatch "^2.2.1"
 
-remark-arbitrary-delimiter@^0.1.0:
-  version "0.1.0"
-  resolved "https://registry.npmjs.org/remark-arbitrary-delimiter/-/remark-arbitrary-delimiter-0.1.0.tgz"
-  integrity sha512-UAIoXWJJH1utAP9a0MNm4PtoiawDRnVGrT5gq64+QLSCyy24bpFnPTjIBZvT1qMa766o7xoEo+XM3eHTZv6+Gw==
+remark-arbitrary-delimiter@*:
+  version "0.2.0"
+  resolved "https://registry.npmjs.org/remark-arbitrary-delimiter/-/remark-arbitrary-delimiter-0.2.0.tgz"
+  integrity sha512-oIMQygic0py/sZYHBhpBX/MAqBajYVfV3B1rPctKPy5N4UmZQ+XkhBoiHm2LpFqyuHbvllIa+5KunlJERiDZsg==
   dependencies:
     unist-util-visit "^5.0.0"
 

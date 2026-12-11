@@ -42,7 +42,7 @@
     "@vercel/analytics": "^1.1.1",
     "lucide-svelte": "^0.279.0",
     "open-props": "^1.5.16",
-    "remark-arbitrary-delimiter": "^0.1.0"
+    "remark-arbitrary-delimiter": "*"
   },
   "allowScripts": {
     "@sveltejs/kit@1.25.2": true,
